@@ -1,0 +1,113 @@
+Captura 26 – Creación de Estructura de Directorios
+🔹 Paso 1 – Crear carpeta principal
+mkdir proyecto_examen
+
+🔹 Paso 2 – Entrar a la carpeta
+cd proyecto_examen
+
+🔹 Paso 3 – Crear subdirectorios
+mkdir backend frontend mobile docs
+
+🔹 Paso 4 – Ver estructura con tree
+
+(Si no tienes tree:)
+
+sudo apt install tree
+
+
+Luego:
+
+tree
+
+
+Debe verse algo como:
+
+.
+├── backend
+├── docs
+├── frontend
+└── mobile
+
+
+🎯 Esa es la captura.
+
+📌 Captura 27 – Navegación y Listado
+
+Dentro de proyecto_examen:
+
+pwd
+
+
+Luego:
+
+ls -la
+
+
+Luego entrar a una carpeta:
+
+cd backend
+
+
+Y nuevamente:
+
+pwd
+ls -la
+
+
+🎯 Debe verse uso de cd, pwd y ls -la.
+
+📌 Captura 28 – Redirección de Salida
+
+Estando dentro de backend:
+
+🔹 Crear archivo con >
+echo "Hola mundo examen" > archivo.txt
+
+🔹 Agregar contenido con >>
+echo "Segunda linea" >> archivo.txt
+
+🔹 Ver contenido
+cat archivo.txt
+
+
+Debe verse:
+
+Hola mundo examen
+Segunda linea
+
+
+🎯 Esa es la evidencia.
+
+📌 Captura 29 – Búsqueda con grep
+
+Buscar palabra dentro del archivo:
+
+grep "Hola" archivo.txt
+
+
+Debe mostrar:
+
+Hola mundo examen
+
+
+También puedes probar:
+
+grep "Segunda" archivo.txt
+
+📌 Captura 30 – Permisos y Sticky Bit
+🔹 Volver al directorio principal
+cd ..
+
+🔹 Dar permisos con Sticky Bit (1777)
+chmod 1777 proyecto_examen
+
+🔹 Verificar permisos
+ls -ld proyecto_examen
+
+
+Debe verse algo como:
+
+drwxrwxrwt
+
+
+⚠️ La t al final indica Sticky Bit activado.
